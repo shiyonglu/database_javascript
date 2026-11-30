@@ -1,6 +1,6 @@
 **Project description**
 
-In this project, In this project, you will create a user table and use it to register new users and allow them to sign in to a website. You will also learn how to implement sessions in code to manage user authentication and maintain login states.  This project will take 4 weeks. 
+In this project, you will create a user table and use it to register new users and allow them to sign in to a website. You will also learn how to implement sessions in code to manage user authentication and maintain login states.  This project will take 4 weeks. 
 
 Watch [video 1](https://www.youtube.com/watch?v=vrj9AohVhPA) to get a good understanding of an example project, and then watch  [video 2](https://www.youtube.com/watch?v=XBJRBB14ijY) and [video 3](https://www.youtube.com/watch?v=MaBphsJLrGY) for an explanation of the source code for the example project. 
 
